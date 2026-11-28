@@ -1,4 +1,5 @@
-olha pronto fiz documenta externo do projeto para controla agendamento: Entre no [@Notion](plugin://notion@openai-curated-remote?remotePluginId=plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e)  ajuste o planejamento e atualização para visita brasília no dia 28 até 29 de mês 11 de 2026 a ideia é você ajusta e monitorar dados da habilidade junto comigo durante viagem.
+#Documenta externo do projeto para controla agendamento:
+Entre no @Notion ajuste o planejamento e atualização para visita brasília no dia 28 até 29 de mês 11 de 2026 a ideia é você ajusta e monitorar dados da habilidade junto comigo durante viagem.
 
 \###Link referencia: 
 [link página principal]
